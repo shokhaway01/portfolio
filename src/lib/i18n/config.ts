@@ -1,0 +1,12 @@
+export const i18n = {
+  defaultLocale: "ru",
+  locales: ["uz", "ru", "en"],
+} as const;
+
+export type Locale = (typeof i18n)["locales"][number];
+
+export const localeNames: Record<Locale, string> = {
+  uz: "Ozbekcha",
+  ru: "Русский",
+  en: "English",
+};

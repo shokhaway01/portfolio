@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Haqimda",
+    "portfolio": "Loyihalar",
+    "cv": "Rezyume",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "eyebrow": "Frontend dasturchi",
+    "title": "Salom, men Karimov Shoxjahon",
+    "subtitle": "Zamonaviy veb-ilovalar yarataman",
+    "cta_projects": "Loyihalarni korish",
+    "cta_contact": "Boglanish",
+    "scroll": "Pastga scroll qiling"
+  },
+  "stats": {
+    "experience": "yillik tajriba",
+    "projects": "tugatilgan loyihalar",
+    "technologies": "texnologiya"
+  },
+  "about": {
+    "title": "Haqimda",
+    "bio": "Men frontend dasturlash sohasida 5 yildan ortiq tajribaga ega bolgan mutaxassisman. Zamonaviy texnologiyalar yordamida foydalanuvchilar uchun qulay va chiroyli veb-ilovalar yarataman.",
+    "location": "Manzil",
+    "email": "Email",
+    "availability": "Ishga tayyorman"
+  },
+  "portfolio": {
+    "title": "Loyihalar",
+    "filter_all": "Hammasi",
+    "filter_featured": "Tanlangan",
+    "view_live": "Jonli korish",
+    "view_github": "GitHub"
+  },
+  "cv": {
+    "title": "Rezyume",
+    "download": "PDF yuklab olish",
+    "experience": "Ish tajribasi",
+    "education": "Ta'lim",
+    "skills": "Ko'nikmalar",
+    "contact": "Boglanish"
+  },
+  "contact": {
+    "title": "Boglanish",
+    "subtitle": "Birga ishlashga tayyorman",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Emailingiz",
+      "subject": "Mavzu",
+      "message": "Xabar",
+      "submit": "Yuborish"
+    }
+  },
+  "footer": {
+    "copyright": "Barcha huquqlar himoyalangan",
+    "builtWith": "Yaratilgan"
+  }
+}

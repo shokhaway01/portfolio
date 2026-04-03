@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Главная",
+    "about": "Обо мне",
+    "portfolio": "Портфолио",
+    "cv": "Резюме",
+    "contact": "Контакты"
+  },
+  "hero": {
+    "eyebrow": "Frontend-разработчик",
+    "title": "Привет, я Каримов Шохжахон",
+    "subtitle": "Создаю цифровые продукты будущего",
+    "cta_projects": "Смотреть проекты",
+    "cta_contact": "Связаться",
+    "scroll": "Прокрутите вниз"
+  },
+  "stats": {
+    "experience": "лет опыта",
+    "projects": "завершённых проектов",
+    "technologies": "технологий"
+  },
+  "about": {
+    "title": "Обо мне",
+    "bio": "Я frontend-разработчик с более чем 5-летним опытом. Создаю современные, удобные и красивые веб-приложения с использованием передовых технологий.",
+    "location": "Местоположение",
+    "email": "Email",
+    "availability": "Доступен для работы"
+  },
+  "portfolio": {
+    "title": "Проекты",
+    "filter_all": "Все",
+    "filter_featured": "Избранное",
+    "view_live": "Смотреть",
+    "view_github": "GitHub"
+  },
+  "cv": {
+    "title": "Резюме",
+    "download": "Скачать PDF",
+    "experience": "Опыт работы",
+    "education": "Образование",
+    "skills": "Навыки",
+    "contact": "Контакты"
+  },
+  "contact": {
+    "title": "Связаться",
+    "subtitle": "Давайте обсудим ваш проект",
+    "form": {
+      "name": "Ваше имя",
+      "email": "Ваш email",
+      "subject": "Тема",
+      "message": "Сообщение",
+      "submit": "Отправить"
+    }
+  },
+  "footer": {
+    "copyright": "Все права защищены",
+    "builtWith": "Создано с"
+  }
+}
